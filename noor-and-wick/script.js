@@ -12,7 +12,7 @@ const SITE_CONFIG = {
   instagramHandle: '@glow&shine.candles',
   instagramUrl: 'https://instagram.com/glow&shine.candles',
   phoneDisplay: '+91 75187 60355',
-  whatsappNumber: '7518760355' // Replace with real 10-digit number prefixed by 91 (no + or spaces)
+  whatsappNumber: '917518760355' // Replace with real 10-digit number prefixed by 91 (no + or spaces)
 };
 
 // Designer Candle Catalog (Edit prices, scents, shades or descriptions freely!)
